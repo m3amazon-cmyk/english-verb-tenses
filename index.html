@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>English verb tenses in Arabic</title>
+<meta name="description" content="The 12 English verb tenses explained in English and Arabic, with timelines, common mistakes and practice.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'><path fill='%233d348b' d='M0 0h10v30H0z'/><path fill='%23f7b801' d='M10 0h10v30H10z'/><path fill='%230b7a75' d='M20 0h10v30H20z'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top wrap">
+  <nav class="scroll" aria-label="Sections">
+    <a href="#map">Tense map</a><a href="#lesson">Lessons</a><a href="#compare">Compare</a><a href="#spelling">Spelling</a><a href="#verbs">Irregular verbs</a><a href="#test">Test</a>
+  </nav>
+  <button id="arToggle" type="button" aria-pressed="true">Arabic: on</button>
+</header>
+
+<main>
+<section id="map">
+  <div class="wrap intro">
+    <div>
+      <h1>English verb tenses</h1>
+      <p class="ar big" lang="ar" dir="rtl">أزمنة الفعل في اللغة الإنجليزية</p>
+    </div>
+    <div>
+      <p>Choose a verb and see it in all 12 tenses. Then open a tense to learn it.</p>
+      <p class="ar" lang="ar" dir="rtl">اختر فعلًا وشاهده في الأزمنة الاثني عشر، ثم افتح أي زمن لتتعلمه.</p>
+      <div class="btns" id="verbPick" role="group" aria-label="Choose a verb"></div>
+    </div>
+  </div>
+  <div class="map" id="mapGrid"></div>
+</section>
+
+<section class="wrap" id="idea">
+  <h2>Two questions give you every tense</h2>
+  <p class="ar sub" lang="ar" dir="rtl">سؤالان يوصلانك إلى أي زمن</p>
+  <div class="two">
+    <div>
+      <h3>1. When?</h3>
+      <p>Past, present or future.</p>
+      <p class="ar" lang="ar" dir="rtl">متى؟ ماضٍ أو مضارع أو مستقبل.</p>
+    </div>
+    <div>
+      <h3>2. How do we see the action?</h3>
+      <dl id="aspects"></dl>
+    </div>
+  </div>
+  <h3>The verb forms you need</h3>
+  <div class="scroll"><table>
+    <thead><tr><th>Form</th><th>Regular</th><th>Irregular</th><th>Used in</th></tr></thead>
+    <tbody>
+      <tr><td>Base (V1) <span class="ar" lang="ar" dir="rtl">المصدر</span></td><td>work</td><td>write</td><td>present simple; after do, did, will</td></tr>
+      <tr><td>-ing <span class="ar" lang="ar" dir="rtl">الاستمرار</span></td><td>working</td><td>writing</td><td>all continuous tenses, after be</td></tr>
+      <tr><td>Past (V2) <span class="ar" lang="ar" dir="rtl">الماضي</span></td><td>worked</td><td>wrote</td><td>past simple, positive only</td></tr>
+      <tr><td>Past participle (V3) <span class="ar" lang="ar" dir="rtl">التصريف الثالث</span></td><td>worked</td><td>written</td><td>all perfect tenses, after have</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="lesson">
+  <div class="wrap lessonbar">
+    <h2>Lessons</h2>
+    <div class="btns" id="courseFilter" role="group" aria-label="Choose a course"></div>
+  </div>
+  <nav class="chips scroll" id="chips" aria-label="Tenses"></nav>
+  <div id="lessonBody"></div>
+</section>
+
+<section class="wrap" id="compare">
+  <h2>Tenses that students mix up</h2>
+  <p class="ar sub" lang="ar" dir="rtl">أزمنة يخلط بينها الطلاب</p>
+  <div id="pairs"></div>
+</section>
+
+<section class="wrap" id="spelling">
+  <h2>Spelling and state verbs</h2>
+  <p class="ar sub" lang="ar" dir="rtl">قواعد الإملاء وأفعال الحالة</p>
+  <div class="three" id="spell"></div>
+  <h3>State verbs: not normally used with -ing</h3>
+  <p class="ar" lang="ar" dir="rtl">أفعال الحالة لا تأخذ ing عادةً لأنها ليست حركة.</p>
+  <dl class="states" id="states"></dl>
+  <p>Some verbs have two meanings. <b>I think</b> it is good (opinion), but <b>I am thinking</b> about it (action). <b>I have</b> a car (own), but <b>I am having</b> lunch (eat).</p>
+  <p class="ar" lang="ar" dir="rtl">بعض الأفعال لها معنيان: have بمعنى «يملك» فعل حالة، وبمعنى «يتناول الطعام» فعل حركة.</p>
+</section>
+
+<section class="wrap" id="verbs">
+  <h2>Irregular verbs</h2>
+  <p class="ar sub" lang="ar" dir="rtl">الأفعال الشاذة</p>
+  <p>The verb <b>read</b> has one spelling, but V2 and V3 sound like "red".</p>
+  <p class="ar" lang="ar" dir="rtl">الفعل read يُكتب بالشكل نفسه، لكن التصريفين الثاني والثالث يُنطقان مثل red.</p>
+  <div class="tools">
+    <label for="vSearch">Search in English or Arabic</label>
+    <input id="vSearch" type="search" autocomplete="off">
+    <div class="btns" id="vPattern" role="group" aria-label="Choose a pattern"></div>
+  </div>
+  <p id="vCount" aria-live="polite"></p>
+  <div class="scroll"><table id="vTable">
+    <thead><tr><th>V1</th><th>V2</th><th>V3</th><th class="ar">Arabic</th></tr></thead>
+    <tbody></tbody>
+  </table></div>
+</section>
+
+<section id="test" class="testband">
+  <div class="wrap">
+    <h2>Mixed test</h2>
+    <p class="ar sub" lang="ar" dir="rtl">اختبار شامل</p>
+    <p>Ten questions from different tenses. Choose a level to start.</p>
+    <div class="btns" id="testLevel" role="group" aria-label="Choose a test level"></div>
+    <div id="testBody"></div>
+  </div>
+</section>
+</main>
+
+<footer class="wrap">
+  <p>English verb tenses, for teachers and students. <span class="ar" lang="ar" dir="rtl">للمعلمين والطلاب</span></p>
+  <p><a href="#map">Back to the tense map</a></p>
+</footer>
+<noscript><p class="wrap">This page needs JavaScript to show the lessons.</p></noscript>
+<script src="lessons.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
